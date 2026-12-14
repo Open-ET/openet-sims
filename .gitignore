@@ -25,6 +25,9 @@ dist/
 # MacOS
 .DS_Store
 
+# VSCode
+.vscode
+
 # Earth Engine keys
 privatekey.json
 privatekey.b64
