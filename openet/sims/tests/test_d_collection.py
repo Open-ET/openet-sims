@@ -64,7 +64,6 @@ def test_Collection_init_default_parameters():
     assert m.et_reference_band is None
     assert m.et_reference_resample is None
     assert m.cloud_cover_max == 70
-    assert set(m._interp_vars) == {'ndvi', 'et_fraction'}
     assert m.filter_args == {}
     assert m.model_args == {}
 
@@ -82,8 +81,8 @@ def test_Collection_init_cloud_cover_max_str():
 @pytest.mark.parametrize(
     'coll_id, start_date, end_date',
     [
-        # ['LANDSAT/LT04/C02/T1_L2', '1981-01-01', '1982-01-01'],
-        # ['LANDSAT/LT04/C02/T1_L2', '1994-01-01', '1995-01-01'],
+        ['LANDSAT/LT04/C02/T1_L2', '1981-01-01', '1982-01-01'],
+        ['LANDSAT/LT04/C02/T1_L2', '1994-01-01', '1995-01-01'],
         ['LANDSAT/LT05/C02/T1_L2', '1983-01-01', '1984-01-01'],
         ['LANDSAT/LT05/C02/T1_L2', '2012-01-01', '2013-01-01'],
         ['LANDSAT/LE07/C02/T1_L2', '1998-01-01', '1999-01-01'],

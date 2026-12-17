@@ -131,10 +131,6 @@ class Collection:
         if self.et_reference_resample:
             self.model_args['et_reference_resample'] = self.et_reference_resample
 
-        # Model specific variables that can be interpolated to a daily timestep
-        # CGM - Should this be specified in the interpolation method instead?
-        self._interp_vars = ['ndvi', 'et_fraction']
-
         self.landsat_c02_l2_collections = [
             'LANDSAT/LT04/C02/T1_L2',
             'LANDSAT/LT05/C02/T1_L2',
